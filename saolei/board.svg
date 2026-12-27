@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 526 334" fill="none">
+  <defs>
+    <linearGradient id="lid" x2=".75" y2="1">
+      <stop stop-color="#d5f8e1"/><stop offset="1" stop-color="#90cbb9"/>
+    </linearGradient>
+    <linearGradient id="open" x2="1" y2=".75">
+      <stop stop-color="#477f78"/><stop offset="1" stop-color="#305f5f"/>
+    </linearGradient>
+    <linearGradient id="wave" x1=".1" y1=".2" x2=".95" y2=".3">
+      <stop stop-color="#ffb080"/><stop offset=".48" stop-color="#ff7657"/><stop offset="1" stop-color="#fb6149"/>
+    </linearGradient>
+    <linearGradient id="plinth">
+      <stop stop-color="#245759"/><stop offset=".5" stop-color="#3a7770"/><stop offset=".5" stop-color="#275959"/><stop offset="1" stop-color="#163d41"/>
+    </linearGradient>
+    <path id="tile" d="M-48-3-6-25Q0-28 6-25L48-3Q54 0 48 3L6 25Q0 28-6 25L-48 3Q-54 0-48-3Z"/>
+    <g id="up">
+      <path d="M-51-12V0Q-51 2-48 3L-6 25Q0 28 6 25L48 3Q51 2 51 0V-12Z" fill="#72ad9f"/>
+      <path d="M0-9V26.5Q3 26.5 6 25L48 3Q51 2 51 0V-12Z" fill="#528e85"/>
+      <use xlink:href="#tile" y="-12" fill="url(#lid)" stroke="#c4edd8" stroke-width="1.4"/>
+      <path d="M-43-13-5-33Q0-35 5-33L43-13" stroke="#f0ffea" stroke-width="2.25" stroke-linecap="round" opacity=".65"/>
+    </g>
+    <g id="down">
+      <use xlink:href="#tile" fill="url(#open)" stroke="#558e82"/>
+    </g>
+    <g id="one">
+      <use xlink:href="#down"/>
+      <path transform="matrix(.93 .49 -.95 .5 0 0)" d="M-12-9 0-19H7V13H15V21H-13V13H-3V-7L-8-3Z" fill="#b7f3f9"/>
+    </g>
+    <g id="two">
+      <use xlink:href="#down"/>
+      <path transform="matrix(.93 .49 -.95 .5 0 0)" d="M-17-9Q-14-22 1-22C20-22 22-5 11 5L1 13H17V22H-16V14L2-2Q12-13 1-13Q-6-13-7-6Z" fill="#f9da8c"/>
+    </g>
+    <path id="spark" fill="currentColor" d="M0-13Q1-1 12 0 1 1 0 13-1 1-12 0-1-1 0-13Z"/>
+  </defs>
+  <g transform="translate(255 65)">
+    <path d="M-219 107 0-8 221 106Q234 115 221 124L7 236Q0 240-7 236L-218 125Q-232 116-219 107Z" fill="#102f37" opacity=".5" transform="translate(0 16)"/>
+    <path d="M-222 87V105Q-222 113-211 119L-13 224Q0 231 13 224L211 119Q222 113 222 105V87Z" fill="url(#plinth)" transform="translate(0 8)"/>
+    <path d="M-211 74-13-31Q0-38 13-31L211 74Q231 85 211 96L13 201Q0 208-13 201L-211 96Q-231 85-211 74Z" transform="translate(0 2)" fill="#1b4649" stroke="#76aa99" stroke-width="3"/>
+    <use xlink:href="#up"/>
+    <use xlink:href="#up" x="-54" y="29"/>
+    <use xlink:href="#up" x="54" y="29"/>
+    <use xlink:href="#one" x="-108" y="58"/>
+    <use xlink:href="#two" y="58"/>
+    <use xlink:href="#up" x="108" y="58"/>
+    <use xlink:href="#down" x="-162" y="87"/>
+    <use xlink:href="#one" x="-54" y="87"/>
+    <use xlink:href="#up" x="54" y="87"/>
+    <use xlink:href="#up" x="162" y="87"/>
+    <use xlink:href="#down" x="-108" y="116"/>
+    <use xlink:href="#one" y="116"/>
+    <use xlink:href="#two" x="108" y="116"/>
+    <use xlink:href="#one" x="-54" y="145"/>
+    <use xlink:href="#up" x="54" y="145"/>
+    <use xlink:href="#up" y="174"/>
+    <g transform="translate(54 75)">
+      <ellipse cx="8" cy="2" rx="23" ry="8" fill="#377b72" opacity=".28"/>
+      <path fill="#173e45" d="M-17 1Q-17-7 0-7T17 1V4C16 11-16 11-17 4Z"/>
+      <ellipse rx="17" ry="6" fill="#2d5759"/>
+      <path d="M0-95V-1" stroke="#163940" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-1.5-93V-2" stroke="#5b8278" stroke-width="2" stroke-linecap="round"/>
+      <path d="M3-91C41-118 57-75 100-95Q96-74 80-61L99-43C56-23 39-66 3-40Z" fill="#c34234"/>
+      <path d="M3-96C41-123 57-80 100-100Q96-79 80-66L99-48C56-28 39-71 3-45Z" fill="url(#wave)"/>
+      <path d="M3-95C38-119 57-80 98-99" stroke="#ffc298" stroke-width="2.8" stroke-linecap="round"/>
+      <circle cy="-101" r="6" fill="#ffdc9e"/>
+    </g>
+  </g>
+  <g color="#ffe49b"><use xlink:href="#spark" x="95" y="78"/><use xlink:href="#spark" transform="translate(454 227) scale(.73)"/></g>
+  <g color="#b4e2ce"><use xlink:href="#spark" transform="translate(71 227) scale(.75)"/><use xlink:href="#spark" transform="translate(445 55) scale(.6)"/></g>
+</svg>

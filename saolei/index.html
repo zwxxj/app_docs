@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>口袋扫雷 · 帮助与支持</title>
+  <meta name="description" content="口袋扫雷（Pocket Minefield）iPhone 和 iPad 玩家支持。查看翻格与插旗、提示与复活、购买恢复和本机存档的常见问题，或通过邮件联系开发者。">
+  <meta name="theme-color" content="#f7f8f4">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="support.css">
+  <script defer src="support.js"></script>
+</head>
+<body>
+  <a class="skip" href="#questions">跳至常见问题</a>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m4 7 7 5a1.8 1.8 0 0 0 2 0l7-5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15.5 8V5.5A2.5 2.5 0 0 0 13 3H5.5A2.5 2.5 0 0 0 3 5.5V13a2.5 2.5 0 0 0 2.5 2.5H8"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14.5v2"/></symbol>
+  </svg>
+  <header class="wrap top" id="top">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44"><span>口袋扫雷</span></a>
+    <span class="subtitle">帮助与支持</span>
+    <nav aria-label="页内导航">
+      <a href="#questions">常见问题</a>
+      <a class="contact-link" href="#support"><svg aria-hidden="true"><use href="#mail"/></svg>联系支持</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <p class="platform">Pocket Minefield <span>·</span> iPhone 与 iPad</p>
+        <h1 id="headline">有什么可以帮你？</h1>
+        <div role="search" class="search" hidden>
+          <svg aria-hidden="true"><use href="#search"/></svg>
+          <input id="query" type="search" placeholder="搜索问题，如「恢复购买」" aria-label="搜索常见问题" autocomplete="off" maxlength="80" aria-controls="answers">
+          <kbd aria-hidden="true">/</kbd>
+          <button id="clear" type="button" aria-label="清除搜索" hidden><svg aria-hidden="true"><use href="#cross"/></svg></button>
+        </div>
+        <noscript><a href="#questions">查看常见问题 ↓</a></noscript>
+      </div>
+      <img class="field" src="board.svg" width="526" height="334" alt="">
+    </section>
+    <div class="columns">
+      <section id="questions" aria-labelledby="faq-title">
+        <h2 id="faq-title">常见问题</h2>
+        <div class="filters" role="group" aria-label="按主题筛选" hidden>
+          <button type="button" data-topic="all" aria-pressed="true">全部</button>
+          <button type="button" data-topic="play" aria-pressed="false">游戏玩法</button>
+          <button type="button" data-topic="pay" aria-pressed="false">购买与广告</button>
+          <button type="button" data-topic="save" aria-pressed="false">存档与隐私</button>
+        </div>
+        <p id="status" class="sr-only" role="status"></p>
+        <div id="answers">
+          <details data-topic="play" data-terms="扫雷规则 初学者 新手 长按 插旗 翻格 数字 问号" open>
+            <summary>怎么翻格、插旗和取消标记？</summary>
+            <div class="answer">
+              <p>在翻格模式下，轻点方格将它翻开，长按未翻开的方格即可插旗。再次长按可取消标记。如果启用了问号标记，旗子会先变成问号，再长按一次即可清除。</p>
+              <p>数字表示周围八个方向的地雷总数。翻开所有没有地雷的方格就赢了。</p>
+            </div>
+          </details>
+          <details data-topic="play" data-terms="双击 连开 合击 快速翻格 误触 标错">
+            <summary>为什么轻点数字也会踩雷？</summary>
+            <div class="answer"><p>数字周围的旗子数量和数字相同时，轻点数字会一次翻开周围未插旗的方格。旗子数量正确也可能插错位置，连开前请再检查一遍。</p></div>
+          </details>
+          <details data-topic="play" data-terms="手势 大棋盘 全盘视图 移动 放大 缩小 iPad">
+            <summary>棋盘太大，怎样缩放或跳到其他位置？</summary>
+            <div class="answer"><p>双指捏合或张开可以缩放，拖动可以平移棋盘。也可以点「全盘视图」，再轻点想查看的区域，直接跳过去。</p></div>
+          </details>
+          <details data-topic="play" data-terms="安全格提示 踩雷 复活 奖励 广告 视频 次数">
+            <summary>安全格提示和复活分别有什么用？</summary>
+            <div class="answer"><p>安全格提示会高亮一个安全方格，仍需你自己翻开。复活会撤销刚才导致失败的整步操作，包括一次连开翻出的所有方格。</p><p>每局两种辅助各限一次。使用任意一种辅助后，本局不计入最快纪录。</p></div>
+          </details>
+          <details data-topic="pay" data-terms="内购 恢复购买 免广告 买断 移除广告 换手机 重装 扣款 待批准 订单 付费 解锁">
+            <summary>已购买永久免广告，换设备后怎么恢复？</summary>
+            <div class="answer">
+              <ol><li>确认 App Store 使用的是购买时的 Apple 账户，并连接网络。</li><li>在游戏里打开「游戏菜单 → 设置 → 移除广告」，点「恢复购买」。</li><li>如果购买正在等待批准，先完成批准，再点「查询购买状态」。</li></ol>
+              <p>恢复后可直接使用提示和复活，每局各一次。若已扣款但仍未生效，请先<a href="#support">联系支持</a>，避免重复购买。</p>
+            </div>
+          </details>
+          <details data-topic="pay" data-terms="激励 视频 看广告 无广告 不显示 入口 没有奖励 复活 提示">
+            <summary>为什么没有视频，或看完后没获得奖励？</summary>
+            <div class="answer"><p>广告默认关闭。在支持的商店地区，可以到「设置 → 广告隐私」开启「允许加载广告」。视频是否可用还取决于网络和广告供应。已买断的玩家无需观看视频。</p><p>提前关闭视频或未收到奖励确认时，辅助不会生效。如果已完整看完仍未获得奖励，请记下发生时间和所选功能，发邮件告诉我们。</p></div>
+          </details>
+          <details data-topic="pay" data-terms="关闭广告 取消授权 隐私 撤回 授权 禁用 免费 插屏">
+            <summary>如何关闭广告？关闭后还能玩吗？</summary>
+            <div class="answer"><p>打开「游戏菜单 → 设置 → 广告隐私」，关闭「允许加载广告」。如果此处显示「撤回加载广告的授权」，可点它撤回。</p><p>应用将停止请求新广告并清除缓存的广告。所有难度仍可免费游玩。关闭广告不会解锁买断用户的直接辅助权益。</p></div>
+          </details>
+          <details data-topic="pay" data-terms="账单 退款 支付 扣费 Apple 订单">
+            <summary>怎样申请 App Store 退款？</summary>
+            <div class="answer"><p>请使用购买时的 Apple 账户登录 <a href="https://reportaproblem.apple.com/" rel="noreferrer">Apple 问题报告页面</a>，选择申请退款并按提示提交。退款由 Apple 审核，开发者无法直接操作退款。</p></div>
+          </details>
+          <details data-topic="save" data-terms="纪录 记录 成绩 排行榜 计时 自定义 最快时间">
+            <summary>赢了游戏，为什么最快纪录没有更新？</summary>
+            <div class="answer"><p>只有在初级、中级或高级难度下，未使用提示和复活的胜局才参与最快纪录比较。自定义棋局和使用过辅助的棋局不计入。打开「游戏菜单 → 最快纪录」即可查看各难度的最佳用时。</p></div>
+          </details>
+          <details data-topic="save" data-terms="同步 备份 iCloud 换机 进度 存档 丢失 卸载 数据 重装">
+            <summary>换手机后，能恢复棋局和最快纪录吗？</summary>
+            <div class="answer"><p>当前棋局、设置和最快纪录保存在本机。游戏没有跨设备同步功能，「恢复购买」仅恢复免广告权益。删除应用前请留意，本机存档可能随之丢失。</p></div>
+          </details>
+          <details data-topic="save" data-terms="隐私 数据 授权 个人信息 追踪 Unity 安全">
+            <summary>广告服务会接收哪些信息？</summary>
+            <div class="answer"><p>允许加载广告后，Unity LevelPlay 和实际投放广告的网络可能处理 IP 地址、设备信息、标识符、广告互动和诊断信息，用于投放、统计和防止欺诈。游戏不会把棋盘或纪录姓名发送给广告服务商。</p><p>详情可查阅 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noreferrer">Unity 玩家隐私政策</a>。有关游戏数据的疑问，请<a href="#support">联系支持</a>。</p></div>
+          </details>
+        </div>
+        <div id="empty" hidden>
+          <h3>没找到相关问题</h3><p>试试更短的关键词，或直接<a href="#support">联系支持</a>。</p>
+          <button id="reset" type="button">查看全部问题</button>
+        </div>
+      </section>
+      <aside id="support" aria-labelledby="contact-title" tabindex="-1">
+        <div class="panel">
+          <span class="emblem"><svg aria-hidden="true"><use href="#mail"/></svg></span>
+          <h2 id="contact-title">还需要帮助？</h2>
+          <p>请在邮件中描述遇到的问题，附上设备型号、系统和游戏版本，方便我们排查。</p>
+          <a class="send" href="mailto:zw.zhuangwei@gmail.com?subject=口袋扫雷%20-%20问题反馈">发送邮件<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <div class="address"><a href="mailto:zw.zhuangwei@gmail.com">zw.zhuangwei@gmail.com</a><button id="copy-mail" aria-label="复制邮箱地址" type="button" hidden><svg aria-hidden="true"><use href="#copy"/></svg></button></div>
+          <p id="copied" role="status"></p>
+        </div>
+        <div class="safety"><svg aria-hidden="true"><use href="#lock"/></svg><p>请勿发送账号密码、验证码或完整订单号。附上截图前，请遮挡个人信息。</p></div>
+      </aside>
+    </div>
+  </main>
+  <footer class="wrap"><span>口袋扫雷 · Pocket Minefield</span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
