@@ -85,7 +85,7 @@ details[open] summary::after { display: none; }
 .panel #copied { color: var(--teal); text-align: center; font-size: 13px; font-weight: 600; }
 .safety { display: flex; align-items: flex-start; gap: 8px; margin: 17px 8px; font-size: 13px; color: var(--muted); line-height: 1.8; }
 .safety svg { margin-top: 3px; }
-footer { justify-content: space-between; margin-top: 64px; padding: 26px 0 38px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); }
+footer { justify-content: space-between; flex-wrap: wrap; gap: 4px 18px; margin-top: 64px; padding: 26px 0 38px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); }
 footer a { padding: 8px 0; }
 @media (hover:hover) {
   .send:hover, #reset:hover { background: #09544b; }
@@ -138,6 +138,7 @@ footer a { padding: 8px 0; }
   summary { font-size: 16px; padding: 18px 32px 18px 0; }
   .answer { font-size: 15px; padding-right: 0; line-height: 1.85; }
   footer { font-size: 13px; }
+  footer span { flex-basis: 100%; }
 }
 @media (max-width: 470px) {
   .field { width: 38%; right: -5px; top: 0; }
