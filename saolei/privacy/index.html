@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f8f4">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="How Pocket Minefield for iPhone and iPad handles game saves, purchases and optional ads. Learn how to turn off ads, delete data and contact the developer.">
+  <meta name="description" content="How Pocket Minefield for iPhone and iPad handles game saves, purchases and ads. Learn when ads load, how to report an ad and how to request deletion.">
   <title>Privacy Policy · Pocket Minefield</title>
   <link rel="canonical" href="https://zwxxj.github.io/app_docs/saolei/privacy/">
   <link rel="icon" type="image/png" href="../icon.png">
@@ -21,7 +21,7 @@
     <div class="intro">
       <p class="date">Effective <time datetime="2026-12-28">December 28, 2026</time></p>
       <h1>Privacy Policy</h1>
-      <p class="summary">The game saves your board and best times on your device. Ads are off by default. You can play every difficulty without a game account or ads.</p>
+      <p class="summary">Your board and best times stay on your device. You can play every difficulty without an account. The free game can load ads automatically in supported App Store regions.</p>
       <div class="art" aria-hidden="true">
         <svg viewBox="0 0 160 184" fill="none">
           <path d="M80 11c19 14 41 20 67 23v51c0 42-25 70-67 88C38 155 13 127 13 85V34c26-3 48-9 67-23Z" stroke="#8acbbd" stroke-width="3" fill="#153b3d"/>
@@ -39,8 +39,8 @@
         <ol>
           <li><a href="#game">Game data</a></li>
           <li><a href="#purchases">App Store purchases</a></li>
-          <li><a href="#advertising">Optional ads</a></li>
-          <li><a href="#choices">Your ad controls</a></li>
+          <li><a href="#advertising">How ads work</a></li>
+          <li><a href="#choices">Ad privacy and reports</a></li>
           <li><a href="#support">Support and websites</a></li>
           <li><a href="#retention">Retention and deletion</a></li>
           <li><a href="#contact">Your rights and contact</a></li>
@@ -52,16 +52,18 @@
           <h2>Game data on your device</h2>
           <p>The game saves your board, elapsed time, difficulty, custom settings, hint and revive progress, and a recent copy of your save so you can continue a round or recover from an interrupted save. It also remembers preferences such as haptics, question marks and long-press timing.</p>
           <p>Best times and an optional player name are for local records. You can leave the name blank. The game has no public leaderboard or developer-operated cloud sync. It does not send your board or record name to the developer or ad networks.</p>
-          <p>Even with ads off, the game can keep local statistics about active days, rounds, purchases and rewards. It uses these to measure activity, avoid counting a round twice and limit how often ads appear. Records can include the first and last active days, recent round IDs, your ad choice, ad frequency and estimated ad revenue totals, grouped by store region. The game does not upload these local summaries to a developer server.</p>
+          <p>The game can keep local statistics about active days, rounds, purchases and rewards. It uses these to measure activity, avoid counting a round twice and limit how often ads appear. Records can include the first and last active days, recent round IDs, ad frequency and estimated ad revenue totals by store region. The game does not upload these local summaries to a developer server.</p>
         </section>
         <section id="purchases">
           <h2>App Store purchases</h2>
-          <p>The game uses Apple’s StoreKit to check the App Store region, show available prices and verify purchases, including when ads are off. This lets the game offer eligible features, restore permanent ad removal and handle pending transactions or refunds.</p>
+          <p>The game uses Apple’s StoreKit to check the App Store region, show available prices and verify purchases. This lets the game offer eligible features, restore permanent ad removal and handle pending transactions or refunds.</p>
           <p>The game stores transaction IDs, signing dates and the status of approvals, delivery and revocations on your device. Apple handles billing and refunds. The developer does not receive your payment card details. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store &amp; Privacy</a>.</p>
         </section>
         <section id="advertising">
-          <h2>Optional ads</h2>
-          <p><strong>Ads are off by default.</strong> Where available, turning on <strong>Allow ads</strong> lets the game start advertising services and preload ads before any ad appears. Ads may appear between rounds. You can also choose a video for a safe-square hint or a revive.</p>
+          <h2>How ads work</h2>
+          <p><strong>Starting with version 1.0 (build 2), ads can load automatically in the free game.</strong> This applies to the App Store in the United States, Canada, the United Kingdom, Australia, New Zealand, Hong Kong, Macao and Taiwan. The game uses your App Store region to determine eligibility.</p>
+          <p>When you’re online and the game has verified that you don’t have permanent ad removal, it can start ad services and preload ads. Providers may receive data before you see an ad, even if no ad is ultimately shown. The current version has no in-game switch for loading ads.</p>
+          <p>Ads may appear between rounds. If an ad isn’t ready or fails to load, the game skips it and you can keep playing. You can also choose to watch a video for a safe-square hint or a revive. These videos are optional. A video reward requires confirmation from the ad provider.</p>
           <p>The game uses Unity LevelPlay to select ads, Unity Ads and participating ad networks to serve them, and Unity Ad Quality to review ad content and detect problems. Depending on the ad and configuration, these services may process the following data.</p>
           <ul>
             <li>IP address and approximate location inferred from it, device or app identifiers, device model, operating system, language, screen and connection details.</li>
@@ -69,16 +71,17 @@
             <li>Performance, error and other diagnostic data.</li>
           </ul>
           <p>These services use data to deliver ads, measure results and attribution, improve performance, assess ad quality, calculate revenue and prevent fraud. The game does not supply a custom player ID or send raw purchase receipts as ad parameters.</p>
-          <p>The app does not request Apple’s tracking permission. Allowing ads does not grant that permission. The game signals to LevelPlay that consent for personalized advertising has not been given and sets the opt-out flag for the sale of personal information.</p>
+          <p>The app does not request Apple’s tracking permission. The game tells LevelPlay that consent for personalized advertising has not been given and signals an opt-out from the sale or sharing of personal information. Ad providers may still process device or installation identifiers to serve ads and prevent fraud.</p>
           <p>See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy for players</a> for details about data use, partners, retention, international transfers and your choices.</p>
         </section>
         <section id="choices">
-          <h2>Your ad controls</h2>
+          <h2>Ad privacy and reports</h2>
           <div class="steps">
-            <p>Open <strong>Game menu → Settings → Advertising privacy</strong>. Turn off <strong>Allow ads</strong>. If you see <strong>Revoke permission to load ads</strong> instead, tap it to withdraw your previous choice.</p>
+            <p>Open <strong>Game menu → Settings → Advertising privacy</strong> to read the privacy policies or choose <strong>Report an inappropriate ad</strong>. You can also <a href="mailto:zw.zhuangwei@gmail.com?subject=Report%20an%20inappropriate%20ad">email the developer</a>. Describe the ad, why it was inappropriate and roughly when it appeared. Please leave out personal details.</p>
           </div>
-          <p>The game stops making new ad requests and releases preloaded ads it holds. Services already running may stay active until you quit the app. Turning ads off does not erase data already received by a provider. Use the privacy icon in a Unity ad, when available, or the options in Unity’s policy to manage that data.</p>
-          <p>While permanent ad removal is active, the game stops requesting ads and lets you use hints and revives without videos. Your previous ad choice is saved separately. If eligibility changes, for example after a refund, that choice can apply again unless you turn it off.</p>
+          <p><strong>Permanent ad removal.</strong> Once your purchase is verified, the game stops requesting ads and lets you use one hint and one revive per round without videos. To restore a purchase, go to <strong>Settings → Remove ads → Restore purchases</strong>. Automatic loading can resume if the purchase is refunded or revoked.</p>
+          <p>Ad services already running may stay active until you quit the app. Removing ads does not erase information providers have already received. To manage that data, use the privacy icon in a Unity ad when available or follow the instructions in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s player privacy policy</a>.</p>
+          <p><strong>In version 1.0 (build 1),</strong> ads stay off until you enable them. To stop new requests on that build, turn off <strong>Allow ads</strong> or select <strong>Revoke permission to load ads</strong> under <strong>Advertising privacy</strong>. This setting does not control automatic loading after you update to the current version.</p>
         </section>
         <section id="support">
           <h2>Support and websites</h2>
@@ -94,7 +97,7 @@
         </section>
         <section id="contact">
           <h2>Your rights and contact</h2>
-          <p>Where applicable, we rely on providing the features you request, your choice to enable ads, legal obligations and legitimate interests such as security, fraud prevention and support. You can withdraw your ad choice at any time.</p>
+          <p>Depending on the purpose and applicable law, we process information to provide the features you request, meet legal obligations and pursue legitimate interests such as security, fraud prevention and support. Where we rely on consent, you can withdraw it by <a href="mailto:zw.zhuangwei@gmail.com">contacting the developer</a>.</p>
           <p>Depending on where you live, you may have rights to access, correct, delete or obtain a copy of your personal information, restrict or object to processing, opt out of certain sharing or complain to a privacy regulator. Contact the developer to make a request. We may need to verify it. We cannot remotely access or erase game saves kept only on your device.</p>
           <p>Pocket Minefield is for a general audience and is not directed to children under 13. If you believe a child has provided personal information, please contact us so we can review and address it.</p>
           <p>We will post changes here with a new effective date and seek your permission when required.</p>
