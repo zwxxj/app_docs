@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="向《四方空当》开发者举报不当广告、无法关闭的广告或激励视频奖励问题。先在本机整理内容，再选择邮件发送。">
+  <title>举报不当广告 · 四方空当</title>
+  <style>
+    :root { color-scheme: light dark; --page: #f7f6f0; --ink: #172f2b; --muted: #51645e; --line: #c6d4cc; --accent: #00604c; --tint: #e6f0e9; --paper: #fffefa; --mark: #ac383f; --button: #fff; }
+    @media (prefers-color-scheme:dark) {
+      :root { --page: #101c1a; --ink: #edf4ef; --muted: #b2c4bc; --line: #3f5750; --accent: #8be5c1; --tint: #1e332d; --paper: #152722; --mark: #ff989c; --button: #092c21; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; max-width: 47rem; padding: 0 clamp(1rem,5vw,2rem) 3rem; background: var(--page); color: var(--ink); font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; overflow-wrap: anywhere; }
+    a { color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .21em; }
+    a:hover { text-decoration-thickness: .15em; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    header, footer { display: flex; align-items: center; justify-content: space-between; gap: .6rem 1rem; flex-wrap: wrap; font-size: .94rem; }
+    header { padding: 1.05rem 0; border-bottom: 1px solid var(--line); }
+    header strong { display: inline-flex; align-items: center; gap: .6rem; font-size: 1.1rem; letter-spacing: .06em; }
+    .suit { display: inline-grid; place-content: center; background: var(--paper); border: 1px solid var(--line); border-radius: .27rem; width: 1.56rem; height: 2rem; transform: rotate(-8deg); color: var(--mark); font: 1.4rem Georgia,serif; }
+    footer { border-top: 1px solid var(--line); margin-top: 2.6rem; padding-top: 1.2rem; color: var(--muted); }
+    h1, h2 { line-height: 1.4; text-wrap: balance; }
+    h1 { font-size: clamp(2rem,6vw,2.55rem); margin: 2rem 0 .35rem; letter-spacing: .03em; }
+    h2 { font-size: 1.32rem; margin: 2rem 0 .65rem; }
+    p { margin: .6rem 0; }
+    .note { margin: 1.35rem 0; background: var(--tint); padding: 1rem 1.2rem; border-radius: .75rem; }
+    .note p:first-child { margin-top: 0; }
+    .note p:last-child { margin-bottom: 0; }
+    .small { font-size: .94rem; color: var(--muted); }
+    .fields, .actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,15rem), 1fr)); gap: 1rem; }
+    form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    label { min-width: 0; display: block; font-weight: 600; }
+    [hidden] { display: none !important; }
+    input, select, textarea, button { display: block; width: 100%; min-height: 3rem; margin: .3rem 0 0; padding: .65rem .8rem; border: 1px solid var(--muted); border-radius: .6rem; color: var(--ink); background: var(--paper); font: inherit; line-height: 1.6; font-weight: 400; }
+    textarea { resize: vertical; }
+    ::placeholder { color: var(--muted); opacity: .92; }
+    button { border-color: var(--accent); cursor: pointer; color: var(--accent); font-weight: 600; }
+    button[type=submit] { background: var(--accent); color: var(--button); }
+    #status:empty { display: none; }
+    #status { margin: 0; }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <strong><span class="suit" aria-hidden="true">♦</span>四方空当</strong>
+    <a href="../privacy/">隐私政策</a>
+  </header>
+  <main>
+    <h1>举报不当广告</h1>
+    <p>如果广告内容不当、误导点击、无法关闭，或你看完视频没有收到奖励，可以在这里整理问题并发给开发者。</p>
+    <div class="note">
+      <p><strong>怎样找到广告编号？</strong></p>
+      <p>在游戏中打开「游戏菜单 → 设置 → 举报不当广告」，核对最近一次广告的时间和形式。如果有「复制广告编号」按钮，可以复制后粘贴到下方。没有编号也能举报。</p>
+    </div>
+    <section id="compose" hidden>
+      <h2>填写举报内容</h2>
+      <p class="small" id="instructions">只有问题描述必填。内容在本机整理，打开邮件草稿后需要你确认发送。请勿填写密码、账户或支付资料。</p>
+      <form id="report" autocomplete="off" aria-describedby="instructions">
+        <div class="fields">
+          <label>问题类型
+            <select id="kind">
+              <option>不当或不适龄内容</option>
+              <option>误导点击或跳转</option>
+              <option>广告无法关闭</option>
+              <option>未收到视频奖励</option>
+              <option>其他广告问题</option>
+            </select>
+          </label>
+          <label>广告形式
+            <select id="format">
+              <option>不确定</option>
+              <option>插屏</option>
+              <option>激励视频</option>
+              <option>横幅</option>
+            </select>
+          </label>
+        </div>
+        <label>出现时间和时区（选填）
+          <input id="shown" type="text" maxlength="60" placeholder="例如 12 月 30 日晚上 8 点左右，北京时间">
+        </label>
+        <label>广告编号（选填）
+          <input id="ref" type="text" maxlength="120" autocapitalize="none" spellcheck="false" placeholder="仅粘贴对应广告的编号">
+        </label>
+        <label>问题描述（必填）
+          <textarea id="details" rows="5" maxlength="500" required placeholder="请描述广告内容和出现的问题。若奖励未到账，请写明所选的智能提示、额外撤销或本局主题。"></textarea>
+        </label>
+        <div class="actions">
+          <button type="submit">打开邮件草稿</button>
+          <button type="button" id="copy">复制举报内容</button>
+        </div>
+        <p role="status" class="small" id="status"></p>
+        <label id="manual" hidden>请手动复制以下内容
+          <textarea id="draft" rows="7" readonly></textarea>
+        </label>
+      </form>
+    </section>
+    <section>
+      <h2>直接发邮件</h2>
+      <p>收件邮箱为 <a href="mailto:zw.zhuangwei@gmail.com?subject=%E5%9B%9B%E6%96%B9%E7%A9%BA%E5%BD%93%20-%20%E5%B9%BF%E5%91%8A%E4%B8%BE%E6%8A%A5">zw.zhuangwei@gmail.com</a>。如果没有自动打开邮件应用，请在常用邮箱中写信，主题注明「四方空当 · 广告举报」，附上出现时间、广告内容和问题描述。</p>
+      <p>截图可在邮件中自行添加，请先遮挡通知、账号和其他个人信息。不必再次点击有问题的广告。</p>
+      <p class="small">页面不会自动发送举报，也不会自动读取你的剪贴板。点击打开草稿后，邮件应用可能同步草稿。请核对收件人和内容，并在邮件应用中点发送。详见<a href="../privacy/#contact">邮件和隐私说明</a>。</p>
+    </section>
+  </main>
+  <footer>
+    <span>四方空当 · 玩家支持</span>
+    <a href="../privacy/">隐私政策</a>
+    <a href="#top">回到顶部</a>
+  </footer>
+  <script>
+    (() => {
+      'use strict';
+      const el = id => document.getElementById(id);
+      const form = el('report');
+      const details = el('details');
+      const status = el('status');
+      const reset = () => {
+        details.setCustomValidity('');
+        el('manual').hidden = true;
+        el('draft').value = '';
+        status.textContent = '';
+      };
+      form.addEventListener('input', reset);
+      function compose() {
+        reset();
+        if (!details.value.trim()) details.setCustomValidity('请简要描述你遇到的问题。');
+        if (!form.reportValidity()) return null;
+        const subject = '四方空当 · 广告举报 · ' + el('kind').value;
+        const lines = ['《四方空当》广告举报', '问题类型　' + el('kind').value, '广告形式　' + el('format').value];
+        if (el('shown').value.trim()) lines.push('出现时间　' + el('shown').value.trim());
+        if (el('ref').value.trim()) lines.push('广告编号　' + el('ref').value.trim());
+        lines.push('', '问题描述', details.value.trim().replace(/\r?\n/g, '\r\n'));
+        return { subject, body: lines.join('\r\n') };
+      }
+      function manual(body) {
+        el('manual').hidden = false;
+        el('draft').value = body;
+        el('draft').focus();
+        el('draft').select();
+        status.textContent = '请复制举报内容，粘贴到邮件中，再发往下方邮箱。';
+      }
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        const message = compose();
+        if (!message) return;
+        const url = 'mailto:zw.zhuangwei@gmail.com?subject=' + encodeURIComponent(message.subject) + '&body=' + encodeURIComponent(message.body.replace(/[\uD800-\uDFFF]/gu, '\uFFFD'));
+        if (url.length > 1900) {
+          manual(message.body);
+          status.textContent = '内容较长，为避免邮件截断，请复制下面的全文，直接发到下方邮箱。';
+          return;
+        }
+        status.textContent = '请在邮件应用中确认发送。如果没有打开草稿，请复制举报内容，直接发到下方邮箱。';
+        try { window.location.href = url; } catch { manual(message.body); }
+      });
+      el('copy').addEventListener('click', async () => {
+        const message = compose();
+        if (!message) return;
+        try {
+          await navigator.clipboard.writeText(message.body);
+          status.textContent = '举报内容已复制。请粘贴到邮件中，发到下方邮箱。';
+        } catch {
+          manual(message.body);
+        }
+      });
+      el('compose').hidden = false;
+    })();
+  </script>
+</body>
+</html>
